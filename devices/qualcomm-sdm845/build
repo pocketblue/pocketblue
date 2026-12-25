@@ -26,7 +26,6 @@ dnf -y install \
 
 systemctl enable \
     hexagonrpcd-sdsp.service \
-    bootmac-bluetooth.service \
     tqftpserv.service \
     qbootctl.service \
     rmtfs.service
