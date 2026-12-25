@@ -18,7 +18,7 @@ dnf -y install \
 
 # Services
 
-systemctl enable qbootctl.service bootmac-bluetooth
+systemctl enable qbootctl.service
 
 # Kernel
 
